@@ -10,7 +10,7 @@ To design, implement, and verify the functionality of basic AND, OR, and NOT log
 # Boolean Function
 The basic logic gates realize the following Boolean functions:
 
-•	AND: Y_AND = A . B
+•	AND: Y_AND = A . B 
 •	OR: Y_OR = A + B
 •	NOT: Y_NOT = A'
 
